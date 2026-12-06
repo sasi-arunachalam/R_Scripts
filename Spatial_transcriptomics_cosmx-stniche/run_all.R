@@ -1,0 +1,10 @@
+# From the project folder, run: Rscript run_all.R
+set.seed(481)
+dir.create("data", showWarnings = FALSE)
+dir.create("results", showWarnings = FALSE)
+source("scripts/00_simulate.R")
+source("scripts/01_io_annotation.R")
+source("scripts/02_annotate_cells.R")
+source("scripts/03_prepare_fovs.R")
+source("scripts/04_spatial_niches.R")
+source("scripts/05_export_cells.R")

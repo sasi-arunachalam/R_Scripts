@@ -1,0 +1,3 @@
+"fov","io_status","tumor_fraction","majority"
+"FOV01","IO-naive",0.725,"Tumor"
+"FOV02","IO-exposed",0.73,"Tumor"

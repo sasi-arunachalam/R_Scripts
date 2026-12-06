@@ -1,6 +1,6 @@
 # Spatial proteomics analysis in R
 
-This portfolio example uses 120 fictional patients to show how image-derived immune cell counts can be linked to clinical outcomes. All rows were simulated from scratch. The data include example associations to demonstrate the workflow and support no clinical conclusions.
+This stimulated portfolio example uses 120  patients to show how image-derived immune cell counts can be linked to clinical outcomes. . The data include example associations to demonstrate the workflow and support no clinical conclusions.
 
 ## Run the analysis
 
